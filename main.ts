@@ -36,4 +36,4 @@ for (let i = 0; i < n; i++) {
     bol = false;
   }
 }
-writeFileSync(outDir + '/' + name.replace(/\.in$/, '.out'), out.subarray(0, o));
+writeFileSync(outDir + '/' + name.slice(0, -3) + '.out', out.subarray(0, o));
